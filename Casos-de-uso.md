@@ -1,7 +1,4 @@
 # Proyecto ETS 1º DAW
-## Índice
-- [Diagrama de Casos de Uso](#id4)
-- [Casos de Uso](#id5)
 
 # Diagrama de Casos de Uso <a name="id4"></a>
 
