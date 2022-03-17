@@ -1,6 +1,6 @@
 # Diagrama de Casos de Uso <a name="id4"></a>
 
-![image](https://user-images.githubusercontent.com/90792144/156357057-56b2bef3-5d2d-4a94-9328-02f6caa585da.png)
+![Diagrama Casos de Uso drawio (1)](https://user-images.githubusercontent.com/90792144/158879594-c6280d1b-3972-470f-a38f-7df2abc60ccd.png)
 
 ## Actores
 
