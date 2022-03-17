@@ -165,77 +165,77 @@ ___
 
 ___
 
-| Caso de Uso | Ver Tienda |
+| Caso de Uso | Calcular Stats Personaje |
 | ------------- | ------------- |
 | Fuentes | --- | 
 | Actor | Usuario |
-| Descripción | Se consulta una tienda |
+| Descripción | Se calculan las estadísticas de un personaje |
 | Flujo Básico | --- |
 | Pre-Condiciones | Identificarse |
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
 | Fecha | 17/03/2022 
 
 ___
 
-| Caso de Uso | Ver Tienda |
+| Caso de Uso | Pedir Lista Recursos |
 | ------------- | ------------- |
 | Fuentes | --- | 
 | Actor | Usuario |
-| Descripción | Se consulta una tienda |
+| Descripción | Se pide una lista de recursos necesarios para subir un personaje o arma |
 | Flujo Básico | --- |
-| Pre-Condiciones | Identificarse |
+| Pre-Condiciones | --- |
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
 | Fecha | 17/03/2022 
 
 ___
 
-| Caso de Uso | Ver Tienda |
+| Caso de Uso | Elegir Artefactos |
 | ------------- | ------------- |
 | Fuentes | --- | 
 | Actor | Usuario |
-| Descripción | Se consulta una tienda |
+| Descripción | Elige los artefactos con los que se harán cálculos |
 | Flujo Básico | --- |
-| Pre-Condiciones | Identificarse |
+| Pre-Condiciones | --- |
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
 | Fecha | 17/03/2022 
 
 ___
 
-| Caso de Uso | Ver Tienda |
+| Caso de Uso | Elegir Personaje |
 | ------------- | ------------- |
 | Fuentes | --- | 
 | Actor | Usuario |
-| Descripción | Se consulta una tienda |
+| Descripción | Elige un personaje sobre el que hacer cálculos |
 | Flujo Básico | --- |
-| Pre-Condiciones | Identificarse |
+| Pre-Condiciones | --- |
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
 | Fecha | 17/03/2022 
 
 ___
 
-| Caso de Uso | Ver Tienda |
+| Caso de Uso | Elegir Arma |
 | ------------- | ------------- |
 | Fuentes | --- | 
 | Actor | Usuario |
-| Descripción | Se consulta una tienda |
+| Descripción | Elige un arma sobre el que hacer cálculos |
 | Flujo Básico | --- |
-| Pre-Condiciones | Identificarse |
+| Pre-Condiciones | --- |
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
 | Fecha | 17/03/2022 
 
 ___
