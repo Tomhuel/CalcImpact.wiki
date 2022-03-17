@@ -1,6 +1,7 @@
 # Diagrama de Clases <a name="id1"></a>
 
-![image](https://user-images.githubusercontent.com/90792144/156356475-409f1710-4e57-4978-b672-f7d86c9f2e6e.png)
+![image](https://user-images.githubusercontent.com/90792144/158887795-5e0a0524-a878-4dec-8229-c72312aa59c9.png)
+
 
 ## Clases <a name="id2"></a>
 
