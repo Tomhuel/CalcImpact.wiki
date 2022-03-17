@@ -1,6 +1,6 @@
-# Diagrama de Casos de Uso Calc Impact<a name="id4"></a>
+# Diagrama de Casos de Uso<a name="id4"></a>
 
-![Diagrama Casos de Uso drawio (1)](https://user-images.githubusercontent.com/90792144/158879594-c6280d1b-3972-470f-a38f-7df2abc60ccd.png)
+![image](https://user-images.githubusercontent.com/90792144/158887701-166dc0ed-a11e-40ba-869f-91e321607406.png)
 
 ## Actores
 
