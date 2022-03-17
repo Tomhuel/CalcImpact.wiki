@@ -1,4 +1,4 @@
-# Diagrama de Casos de Uso <a name="id4"></a>
+# Diagrama de Casos de Uso Calc Impact<a name="id4"></a>
 
 ![Diagrama Casos de Uso drawio (1)](https://user-images.githubusercontent.com/90792144/158879594-c6280d1b-3972-470f-a38f-7df2abc60ccd.png)
 
@@ -9,26 +9,161 @@
 | ------------- | ------------- |
 | Descripción | Centraliza toda la aplicación. |
 | Características | Administra la aplicación. |
-| Relaciones | Usuario. |
-| Referencias | Ver Solicitud, Añadir Tienda, Añadir Lugar, Añadir Evento, Eliminar Lugar, Eliminar Evento, Eliminar Tienda, Hacer Reseña, Modificar Lugar, Modificar Tienda, Modificar Evento. |
+| Relaciones | --- |
+| Referencias | Modificar Set Artefactos, Añadir Set Artefactos, Eliminar Set Artefactos, Modificar Personaje, Eliminar Personaje, Añadir Personaje, Eliminar Arma, Añadir Arma, Modificar Arma |
 | Notas | --- | 
-| Autor  | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |
-| Fecha | 02/03/2022 | 
+| Autor  | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
+| Fecha | 17/03/2022 | 
   
   
   
 | Actor | Usuario | 
 | ------------- | ------------- |
-| Descripción | No tiene ningún tipo de poder fuera de solicitar algo al administrador. |
+| Descripción | Solo utiliza la aplicación |
 | Características | --- |
 | Relaciones | Administrador |
-| Referencias| Ver Tienda, Ver Lugar, Ver Usuario, Ver Evento, Eliminar Reseña, Ver Reseñas, Solicitar adición. |
-| Notas | Los usuarios deberán identificarse previamente. |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |
-| Fecha | 02/03/2022 |
+| Referencias| Pedir Lista Recursos, Calcular Stats Personaje, Elegir Arma, Elegir Personaje, Elegir Artefactos |
+| Notas | --- |
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
+| Fecha | 17/03/2022 |
   
 
 ## Casos de Uso <a name="id5"></a>
+
+| Caso de Uso | Añadir Personaje |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Añade un nuevo personaje |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Eliminar Personaje |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Elimina un personaje |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Modificar Personaje |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Se modifica un personaje |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Añadir Arma |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Añade un arma |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Eliminar Arma |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Elimina un arma |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Modificar Arma |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Se modifica un arma |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 02/03/2022 
+
+___
+
+| Caso de Uso | Añadir Set Artefactos |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Se añade un nuevo conjunto de Artefactos |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Eliminar Set Artefactos |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Se elimina un conjunto de artefactos |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Modificar Set Artefactos |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Admin |
+| Descripción | Se modifica un conjunto de Artefactos |
+| Flujo Básico | --- |
+| Pre-Condiciones | --- |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
 
 | Caso de Uso | Ver Tienda |
 | ------------- | ------------- |
@@ -40,263 +175,68 @@
 | Post-Condiciones | --- |
 | Requerimientos | --- |
 | Notas | --- | 
-| Autor Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
-| Fecha 02/03/2022 
-  
-___
-  
-| Caso de Uso |  Ver Lugar |  
-| ------------- | ------------- |
-|Fuentes | --- |
-| Actor | Usuario | 
-| Descripción | Se consulta un lugar | 
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse | 
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |
-| Fecha | 02/03/2022 |
-  
-___
-  
-|Caso de Uso | Ver Usuario | 
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Usuario | 
-| Descripción | Ver el perfil de un usuario |
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |
-| Fecha | 02/03/2022 |
-  
-___
-  
-| Caso de Uso | Ver Evento | 
-| ------------- | ------------- |
-| Fuentes | --- |
-| Actor | Usuario | 
-| Descripción | Consultar un evento | 
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse | 
-| Post-Condiciones | --- |
-| Requerimientos | --- | 
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 |
-  
-___
-  
-| Caso de Uso | Hacer Reseña | 
-| ------------- | ------------- |
-| Fuentes | --- |
-| Actor | Usuario, Admin | 
-| Descripción | Valorizan un evento, usuario, tienda o lugar. |
-| Flujo Básico | --- |
-| Pre-Condiciones | El usuario debe identificarse previamente | 
-| Post-Condiciones | --- |
-| Requerimientos | --- | 
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 |
-  
-___
-  
-| Caso de Uso | Eliminar Reseña | 
-| ------------- | ------------- |
-| Fuentes | --- |
-| Actor | Usuario |
-| Descripción | Elimina una reseña realizada previamente |
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse | 
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Caso de Uso | Ver reseñas |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Usuario |
-| Descripción | Consulta reseñas de un evento, usuario, tienda o lugar. | 
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse 
-| Post-Condiciones | --- |
-| Requerimientos | --- | 
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 |
-  
-___
-  
-| Casos de Uso | Solicitar Adición |
-| ------------- | ------------- |
-| Fuentes | --- |
-| Actor | Usuario | 
-| Descripción | Solicita que añadan un lugar, tienda o evento a la aplicación. |
-| Flujo Básico | --- |
-| Pre-Condiciones | Identificarse | 
-| Post-Condiciones | --- |
-| Requerimientos | --- | 
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |  
-| Fecha | 02/03/2022 |
-  
-___
-  
-| Casos de Uso | Ver solicitud |  
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Mira las solicitudes hechas por los usuarios para añadir una tienda, lugar o evento. | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Añadir Tienda | 
-| ------------- | ------------- |
-| Fuentes | --- |  
-| Actor | Admin |  
-| Descripción | Añade una tienda a la aplicación | 
-| Flujo Básico | --- |  
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |  
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Añadir Lugar |  
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Añade un lugar a la aplicación | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera |  
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Añadir Evento | 
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |  
-| Descripción | Añade un evento a la aplicación |  
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Eliminar Lugar |  
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Elimina un lugar de la aplicación | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- |  
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 |  
-  
-___
-  
-| Casos de Uso | Eliminar Evento |  
-| ------------- | ------------- |
-| Fuentes | --- |  
-| Actor | Admin | 
-| Descripción | Elimina un evento de la aplicación |  
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Eliminar Tienda | 
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Elimina una tienda de la aplicación | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- |  
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Modificar Lugar |  
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Modifica un lugar de la apicación | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
-  
-___
-  
-| Casos de Uso | Modificar Evento |  
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin | 
-| Descripción | Modifica un evento de la aplicación |  
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
+| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Fecha | 17/03/2022 
 
 ___
-  
-| Casos de Uso | Modificar Tienda | 
+
+| Caso de Uso | Ver Tienda |
 | ------------- | ------------- |
 | Fuentes | --- | 
-| Actor | Admin |  
-| Descripción | Modifica una tienda de la aplicación | 
-| Flujo Básico | --- | 
-| Pre-Condiciones | --- | 
-| Post-Condiciones | --- | 
-| Requerimientos | --- | 
+| Actor | Usuario |
+| Descripción | Se consulta una tienda |
+| Flujo Básico | --- |
+| Pre-Condiciones | Identificarse |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
 | Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera | 
-| Fecha | 02/03/2022 | 
+| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Ver Tienda |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Usuario |
+| Descripción | Se consulta una tienda |
+| Flujo Básico | --- |
+| Pre-Condiciones | Identificarse |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Ver Tienda |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Usuario |
+| Descripción | Se consulta una tienda |
+| Flujo Básico | --- |
+| Pre-Condiciones | Identificarse |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Fecha | 17/03/2022 
+
+___
+
+| Caso de Uso | Ver Tienda |
+| ------------- | ------------- |
+| Fuentes | --- | 
+| Actor | Usuario |
+| Descripción | Se consulta una tienda |
+| Flujo Básico | --- |
+| Pre-Condiciones | Identificarse |
+| Post-Condiciones | --- |
+| Requerimientos | --- |
+| Notas | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Victor Manuel Cabrera 
+| Fecha | 17/03/2022 
 
 ___
 
