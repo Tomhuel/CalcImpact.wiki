@@ -1,3 +1,5 @@
+<div align="justify">
+
 ___
 
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/function.png">
@@ -110,3 +112,5 @@ Al tener dos personajes del mismo elemento, se nos aplicará el efecto a nuestro
 
 
 ___
+
+</div>
