@@ -2,7 +2,7 @@
 
 ___
 
-![image](https://user-images.githubusercontent.com/90792144/158887795-5e0a0524-a878-4dec-8229-c72312aa59c9.png)
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagrama de Clases.png">
 
 ## Relaciones
 
