@@ -1,4 +1,6 @@
-# Diagrama de Casos de Uso<a name="id4"></a>
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/casosuso.png">
+
+___
 
 ![image](https://user-images.githubusercontent.com/90792144/158887701-166dc0ed-a11e-40ba-869f-91e321607406.png)
 
