@@ -5,8 +5,8 @@ ___
 - ## Main menu
 In the main menu the user can choose between different options:
 - Calculation of statistics
-- Top kits
-- List of recourses
+- Best Equipment
+- List of resources
 ___
 
 - ## Calculation of statistics
@@ -23,10 +23,10 @@ After choose the statistics, you have to choose the character, equipment and bon
 
 ___
 
-- ## Top kits // 
-After selecting the top kits you will be asked about select the character. After this, it will show the most recommended weapons and set of artifacts with their advantages and disadvantages.
+- ## Best Equipment
+After selecting the Best Equipment option you will be asked about select the character. After this, it will show the most recommended weapons and set of artifacts with their advantages and disadvantages.
 
-  - Top Kits
+  - Best Equipment
 
     - Choose character
 
