@@ -10,7 +10,7 @@ In the main menu the user can choose between different options:
 ___
 
 - ## Calculation of statistics
-Tras seleccionar el cálculo de estadísticas se le pedirá seleccionar el personaje a calcular junto con el equipamiento y los bonus que te ofrecen los artefactos. // After choose the statistics, you have to choose the character, equipment and bonus that the artifacts offers you.
+After choose the statistics, you have to choose the character, equipment and bonus that the artifacts offers you.
 
   - Menu Calculation of Statistics
 
@@ -24,7 +24,7 @@ Tras seleccionar el cálculo de estadísticas se le pedirá seleccionar el perso
 ___
 
 - ## Top kits // 
-Tras seleccionar las mejores equipaciones se le pedirá seleccionar el personaje, tras esto mostrará que set de artefactos y armas son aptas o las más recomendadas junto a sus pros y contras. // The aplication will ask you about a character, after that we will show the best weapons, artifacts and their advantages and disadvantages.
+After selecting the top kits you will be asked about select the character. After this, it will show the most recommended weapons and set of artifacts with their advantages and disadvantages.
 
   - Top Kits
 
