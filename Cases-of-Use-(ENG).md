@@ -1,147 +1,40 @@
-<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/casosuso.png">
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/ENGLISH%20Cases%20of%20Use.png">
 
 ___
 
-![image](https://user-images.githubusercontent.com/90792144/158887701-166dc0ed-a11e-40ba-869f-91e321607406.png)
-
-## Actores
+## Actors
 
 
 | Actor | Admin |
 | ------------- | ------------- |
-| Descripción | Centraliza toda la aplicación. |
-| Características | Administra la aplicación. |
-| Relaciones | --- |
-| Referencias | Modificar Set Artefactos, Añadir Set Artefactos, Eliminar Set Artefactos, Modificar Personaje, Eliminar Personaje, Añadir Personaje, Eliminar Arma, Añadir Arma, Modificar Arma |
-| Notas | --- | 
-| Autor  | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
-| Fecha | 17/03/2022 | 
+| Description | Centraliza toda la aplicación. |
+| Features | Administra la aplicación. |
+| Relations | --- |
+| References | Modify Set Artifacts, Add Set Artifacts, Delete Set Artifacts, Modify Character, Delete Character, Add Character, Delete Weapon, Add Weapon, Modify Weapon |
+| Notes | --- | 
+| Author  | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
+| Date | 17/03/2022 | 
   
   
   
-| Actor | Usuario | 
+| Actor | User | 
 | ------------- | ------------- |
-| Descripción | Solo utiliza la aplicación |
-| Características | --- |
-| Relaciones | Administrador |
-| Referencias| Pedir Lista Recursos, Calcular Stats Personaje, Elegir Arma, Elegir Personaje, Elegir Artefactos |
-| Notas | --- |
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
-| Fecha | 17/03/2022 |
+| Description | Just uses the APP |
+| Features | --- |
+| Relations | Admin |
+| References | Ask List Resources, Calculate Stats Character, Choose Weapon, Choose Character, Choose Artifacts |
+| Notes | --- |
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera |
+| Date | 17/03/2022 |
   
 
 ## Casos de Uso <a name="id5"></a>
 
-| Caso de Uso | Añadir Personaje |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Añade un nuevo personaje |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Caso de Uso | Eliminar Personaje |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Elimina un personaje |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Caso de Uso | Modificar Personaje |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Se modifica un personaje |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Caso de Uso | Añadir Arma |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Añade un arma |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Caso de Uso | Eliminar Arma |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Elimina un arma |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Caso de Uso | Modificar Arma |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Se modifica un arma |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 02/03/2022 
-
-___
-
-| Caso de Uso | Añadir Set Artefactos |
-| ------------- | ------------- |
-| Fuentes | --- | 
-| Actor | Admin |
-| Descripción | Se añade un nuevo conjunto de Artefactos |
-| Flujo Básico | --- |
-| Pre-Condiciones | --- |
-| Post-Condiciones | --- |
-| Requerimientos | --- |
-| Notas | --- | 
-| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
-| Fecha | 17/03/2022 
-
-___
-
-| Case of Use | Delete Set Artifacts |
+| Case of Use | Add Character |
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | Admin |
-| Description | Se elimina un conjunto de artefactos |
+| Description | Adds a new character |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -152,11 +45,116 @@ ___
 
 ___
 
-| Case of Use | Modify a Set of Artifacts |
+| Case of Use | Delete Character |
+| ------------- | ------------- |
+| Resources | --- | 
+| Actor | Admin |
+| Description | Deletes a character |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Modify Character |
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | Admin |
-| Description | Modify a kit of artifacts |
+| Description | Modifies a character |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Add weapon |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Adds a new weapon |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Delete weapon |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Deletes a weapon |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Autor | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Modify weapon |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Modifies a weapon |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 02/03/2022 
+
+___
+
+| Case of Use | Add Set Artifacts |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Adds a new set of artifacts |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Delete Set Artifacts |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Delets a set of artifacts |
+| Basic Flow | --- |
+| Pre-Conditions | --- |
+| Post-Conditions | --- |
+| Requeriments | --- |
+| Notes | --- | 
+| Author | Tomás Nahuel Antela Rizzo & Víctor Manuel Cabrera 
+| Date | 17/03/2022 
+
+___
+
+| Case of Use | Modify Set Artifacts |
+| ------------- | ------------- |
+| Sources | --- | 
+| Actor | Admin |
+| Description | Modifies a set of artifacts |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -171,7 +169,7 @@ ___
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | User |
-| Description | Calculate the statistics of a character |
+| Description | Calculates the statistics of a character |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -186,7 +184,7 @@ ___
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | User |
-| Description | Ask for a list of resources needed to upgrade a character or a weapon |
+| Description | Asks for a list of resources needed to upgrade a character or a weapon |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -201,7 +199,7 @@ ___
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | User |
-| Description | Choose the artifacts to calculate |
+| Description | Chooses the artifacts to calculate |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -216,7 +214,7 @@ ___
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | User |
-| Description | Choose a character to calculate |
+| Description | Chooses a character to calculate |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
@@ -231,7 +229,7 @@ ___
 | ------------- | ------------- |
 | Sources | --- | 
 | Actor | User |
-| Description | Choose a weapon to calculate |
+| Description | Chooses a weapon to calculate |
 | Basic Flow | --- |
 | Pre-Conditions | --- |
 | Post-Conditions | --- |
