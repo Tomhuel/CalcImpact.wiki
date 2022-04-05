@@ -8,5 +8,5 @@ ___
 
 ___
 Calc Impact is a tool that will help you with different characteristics of the famous game Genshin Impact. <br>
-This game is a JRPG,free to play and an open world where you can explore a vast world filled with dungeons,secrets and adventures to live where sometimes there are difficult challenge that not everyone can clear because the equipment of their characters.
+This game is a JRPG, free to play and an open world where you can explore a vast world filled with dungeons, secrets and adventures to live where sometimes there are difficult challenge that not everyone can clear because the equipment of their characters.
 So our app, we want to help that people from stats calculation to optimize the equipment of the different characters in the game.
