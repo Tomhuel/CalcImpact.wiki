@@ -1,3 +1,5 @@
+<div align="justify">
+
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/ENGLISH%20Cases%20of%20Use.png">
 
 ___
@@ -240,3 +242,4 @@ ___
 
 ___
 
+</div>
