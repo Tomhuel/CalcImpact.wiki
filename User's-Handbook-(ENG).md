@@ -1,3 +1,5 @@
+<div align="justify">
+
 ___
 
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/calcimpusua.png">
@@ -43,3 +45,5 @@ After selecting the list of resources you will be asked about choose the charact
     - Choose character
 
     - Choose weapon
+
+</div>
