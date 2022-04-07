@@ -1,3 +1,5 @@
+<div align="justify">
+
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagram%20of%20Classes.png">
 
 ___
@@ -26,4 +28,4 @@ ___
  -A weapon have one or more resources to recolect, and those resources is common for one or more weapons.
 
 
- 
+ </div>
