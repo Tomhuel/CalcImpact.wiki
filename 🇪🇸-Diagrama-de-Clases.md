@@ -1,3 +1,5 @@
+<div align="justify">
+
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/diagramaclases.png">
 
 ___
@@ -27,4 +29,4 @@ ___
  ### Armas-Recursos: 
  -Un arma puede tener uno o varios recursos para recolectar, y estos recursos pueden ser comunes para una o varias armas.
 
- 
+ </div>
