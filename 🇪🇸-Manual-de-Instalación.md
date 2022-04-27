@@ -26,9 +26,9 @@
 ### Instalación Java y Maven
 En primer lugar comprobamos si tenemos Java instalado y cual es su versión. Debemos abrir la CMD y escribir lo siguiente: ``` java -version ```
 
-Si no lo tenemos instalado o su versión es inferior a la requerida podemos instalarlo descargando desde el siguiente enlace la versión deseada. Una vez descargado procederemos a ejecutar el archivo y comenzar la instalación siguiendo los pasos del instalador. Cuando la instalación haya finalizado comprobamos que se haya instalado correctamente realizamos el paso anterior.
+Si no lo tenemos instalado o su versión es inferior a la requerida podemos instalarlo descargando desde el siguiente enlace la versión deseada. Tras completar los pasos del instalador comprobamos que se haya instalado correctamente realizamos el comando anterior.
 
-Haremos lo mismo con Maven, comprobaremos en el CMD si ya lo tenemos y cual es su versión con:
+Luego revisaremos si tenemos Maven instalado:
 
 `mvn -version`
 
