@@ -2,7 +2,7 @@
 
 ___
 
-<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/function.png">
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/function_eng.png">
 
 - # Basic Aspects
 
