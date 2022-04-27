@@ -98,6 +98,7 @@ ___
 | Resources - Weapon | The weapons uses 3 resources to level up. And those resources are used by different weapons |
 | Characters - Chrts_Passive | Each character has 3 passives. And those passives can be repeated on different characters |
 | Weapon - Wpn_Passive | Each weapon has one passive, and a passive can be belong from various different weapons |
+| Characters - Artifacts | Each character can use 5 artifacts as maximum. And an artifact just can be used by one character |
   
   
 ___
