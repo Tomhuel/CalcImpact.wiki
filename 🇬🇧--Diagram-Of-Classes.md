@@ -1,5 +1,7 @@
 <div align="justify">
 
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/diagramaclases_eng.png">
+
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagram%20of%20Classes.png">
 
 ___
