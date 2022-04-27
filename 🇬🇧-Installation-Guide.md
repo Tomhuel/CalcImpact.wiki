@@ -1,32 +1,37 @@
-# Requisitos de la instalación de CalcImpact
+# The requirements of the installation of CalcImpact
 
-## Requisitos hardware
+## Hardware requirements
 
-| Nombre | Descripción |
+| Name | Description |
 | ------------ | ------------ |
-| Procesador | Intel Core i3 o superior, mínimo doble núcleo a 1 GHz |
+| CPU | Intel Core i3 or higher, double core minimum at 1 GHz |
 | RAM | 2GB |
-| Espacio en disco duro | ~1GB |
-| Conexión a Internet | Necesaria |
+| Size | ~1GB |
+| Internet | Needed |
 
 
-## Requisitos Software
+## Software requirements
 
-| Nombre | Descripción |
+| Name | Description |
 | ------------ | ------------ |
-| Sistema Operativo | Windows, Mac, Linux |
+| Operative System | Windows, Mac, Linux |
 | Java | JDK 1.8 |
 
 
-## Instalaciones 
+## Installations 
 
 ***
 
 ## Windows
-### Instalación Java y Maven
-En primer lugar comprobamos si tenemos Java instalado y cual es su versión. Debemos abrir la CMD y escribir lo siguiente: ``` java -version ```
+### Java and Maven installation
+First of all we check if we have Java installed in our computer and what version is it. You must open a CMD and write the next command:
 
-Si no lo tenemos instalado o su versión es inferior a la requerida podemos instalarlo descargando desde el siguiente enlace la versión deseada. Tras completar los pasos del instalador comprobamos que se haya instalado correctamente realizamos el comando anterior.
+` java -version `
+
+If we don't have it in our computer or the version lower that we recommend, install it by going here and download the version that you want. When you complete the installation, check if you installed it correctly with: 
+
+` java -version `
+
 
 Luego revisaremos si tenemos Maven instalado:
 
