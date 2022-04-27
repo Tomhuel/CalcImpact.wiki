@@ -16,17 +16,19 @@ Genshin Impact es un JRPG gratuito de mundo abierto en el que podremos explorar 
 hay desafios con alta dificultad la cual, no todo el mundo puede pasarlos debido a la equipación que llevan sus personajes.
 Por lo tanto en nuestra aplicación queremos poder ayudar a esa gente realizando desde calculos de las estadísticas hasta la forma más óptima de equipar a los diferentes personajes del juego.
 
-- ###  [Funcionamineto](https://github.com/Tomhuel/proyecto-ets-daw/wiki/Funcionamiento-(ES))
+- ###  [Funcionamineto](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Funcionamiento)
 
-- ### [Casos de Uso](https://github.com/Tomhuel/proyecto-ets-daw/wiki/Casos-de-uso)
+- ### [Casos de Uso](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Casos-de-Uso)
 
-- ### [Diagrama de Clases](https://github.com/Tomhuel/proyecto-ets-daw/wiki/Diagrama-de-Clases)
+- ### [Diagrama de Clases](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Diagrama-de-Clases)
 
-- ### [Manual de Instalación](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
+- ### [Diagrama Entidad-Relación](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Diagrama-Entidad-Relaci%C3%B3n)
 
-- ### [Manual de Usuario](https://github.com/Tomhuel/proyecto-ets-daw/wiki/Manual-de-Usuario-(SP))
+- ### [Manual de Instalación](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Manual-de-Instalaci%C3%B3n)
 
-- ### [Manual de Programador](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
+- ### [Manual de Usuario](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Manual-de-Usuario)
+
+- ### [Manual de Programador](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Manual-de-Programador)
 
 ___
 [Volver al inicio](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
