@@ -8,7 +8,7 @@
 
 ___
 
-<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/index.png">
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/index_eng.png">
 
 ___
 Calc Impact is a tool that will help you with different characteristics of the famous game Genshin Impact. <br>
