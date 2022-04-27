@@ -1,5 +1,6 @@
 <div align="justify">
 
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/entidadrelacion.png">
 
 <img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagrama%20Entidad-Relacion.png">
 
