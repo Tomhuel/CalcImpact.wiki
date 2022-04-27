@@ -65,7 +65,8 @@
 | Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código a cada arma |
 | Nombre | VARCHAR(35) | Nombre del arma |
 | AtqBase | INT(5) | Ataque base del arma |
-| Substat | DECIMAL(4,2) | Subestadística del arma |
+| Tipo_Substat | VARCHAR(15) | Subestadística del arma |
+| Substat | DECIMAL(4,2) | Valor de la subestadística del arma |
 | Pasiva | FOREIGN KEY Pasiva_Arma | Pasiva del arma |
 | Recurso1 | FOREIGN KEY Recursos | Primer recurso que usa el arma |
 | Recurso2 | FOREIGN KEY Recursos | Segundo recurso que usa el arma |
@@ -95,11 +96,8 @@ ___
 | Recursos - Enemigos | Los enemigos pueden soltar uno o varios recursos. Y un recurso puede provenir de uno o varios enemigos distintos |
 | Recursos - Personajes | Los personajes usan 4 recursos para subir de nivel. Y estos recursos los utilizan uno o varios personajes |
 | Recursos - Arma | Las armas usan 4 recursos para subir de nivel. Y estos recursos los utilizan uno o varias armas |
-| Recursos - Localizaciones | Los recursos se encuentran en una o varias localizaciones. Y estas localizaciones tienen uno o varios recursos |
 | Personajes - Pasiva_Pjs | Cada personaje tiene obligatoriamente 3 pasivas. Y estas pasivas se pueden repetir en distintos personajes |
-| Localizaciones - Artefactos | En algunas localizaciones podemos conseguir artefactos de 1 o varios conjuntos. Y estos artefactos pertenecen a una sola localización |
 | Arma - Pasiva_Arma | Cada arma tiene una pasiva, y una pasiva puede pertenecer a 1 o varias armas distintas |
-| Localizaciones - Enemigos | Los enemigos se pueden encontrar en 1 o varias localizaciones, y en una localización hay 1 o varios enemigos |
   
   
 ___
