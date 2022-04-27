@@ -2,7 +2,7 @@
 
 ___
 
-<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/calcimpusua.png">
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/calcimpusua_eng.png">
 
 - ## Main menu
 In the main menu the user can choose between different options:
