@@ -1,7 +1,7 @@
 <div align="justify">
 
 
-<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagrama%20Entidad-Relacion.drawio.png">
+<img src="https://github.com/Tomhuel/proyecto-ets-daw/blob/main/Imgs/Diagrama%20Entidad-Relacion.png">
 
 ## Tablas
 
@@ -98,6 +98,7 @@ ___
 | Recursos - Arma | Las armas usan 4 recursos para subir de nivel. Y estos recursos los utilizan uno o varias armas |
 | Personajes - Pasiva_Pjs | Cada personaje tiene obligatoriamente 3 pasivas. Y estas pasivas se pueden repetir en distintos personajes |
 | Arma - Pasiva_Arma | Cada arma tiene una pasiva, y una pasiva puede pertenecer a 1 o varias armas distintas |
+| Artefactos - Personajes | Cada personaje puede equiparse hasta 5 artefactos. Y un artefacto solo puede ser usado por 1 personaje |
   
   
 ___
