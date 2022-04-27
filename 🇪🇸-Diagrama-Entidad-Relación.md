@@ -74,17 +74,17 @@
 ### Tabla Artefactos
 | Campo | Tipo de campo | ¿Qué se almacena? |
 | ------------- | ------------- | ------------- |
-| Código | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código del conjunto de artefactos |
-| Nombre | VARCHAR(40) | X |
-| Pasiva1 | VARCHAR(2000) | X |
-| Pasiva2 | VARCHAR(2000) | X |
+| Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código del conjunto de artefactos |
+| Nombre | VARCHAR(40) | Nombre del conjunto de artefactos |
+| Pasiva1 | VARCHAR(2000) | Pasiva del conjunto de 2 piezas del conjunto de artefactos |
+| Pasiva2 | VARCHAR(2000) | Pasiva del conjunto de 4 piezas del conjunto de artefactos |
 
 ### Tabla Enemigos
 | Campo | Tipo de campo | ¿Qué se almacena? |
 | ------------- | ------------- | ------------- |
-| Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | X |
-| X | X | X |
-| X | X | X |
+| Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código del enemigo |
+| Nombre | VARCHAR(40) | Nombre del enemigo |
+| Recursos | Foreign Key Recursos | Recursos que suelta el enemigo |
 
 
 ## Relaciones
