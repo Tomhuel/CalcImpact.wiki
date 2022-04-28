@@ -27,7 +27,7 @@ So our app, we want to help that people from stats calculation to optimize the e
 
 - ### [User's Handbook](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-User's-Handbook)
 
-- ### [Programmer's Manual](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
+- ### [Programmer's Manual](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-Programmer's-Manual)
 
 ___
 [Return to Home](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
