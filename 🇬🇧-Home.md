@@ -23,7 +23,7 @@ So our app, we want to help that people from stats calculation to optimize the e
 
 - ### [Entity-Relation Diagram](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7--Entity-Relation-Diagram)
 
-- ### [Installation Guide](https://github.com/Tomhuel/proyecto-ets-daw/wiki)
+- ### [Installation Guide](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-Installation-Guide)
 
 - ### [User's Handbook](https://github.com/Tomhuel/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-User's-Handbook)
 
