@@ -26,7 +26,7 @@ First of all we check if we have Java installed in our computer and what version
 
 ` java -version `
 
-If we don't have it in our computer or the version is older than we recommend, install it by going here and download the version that you want. When you complete the installation, check if you installed it correctly with: 
+If we don't have it in our computer or the version is older than we recommend, install it by going [here](https://www.oracle.com/java/technologies/java-se-glance.html) and download the version that you want. When you complete the installation, check if you installed it correctly with: 
 
 ` java -version `
 
@@ -34,7 +34,7 @@ Then we check if we have Maven installed with:
 
 `mvn -version`
 
-If we don't have it in our computer or the version is older than we recommend, install it by going here and download the version that you want for Windows. Once you download it just unzip the file and add environment variables PATH with this: `C:\"Program Files"\Maven\apache-maven-X.X.X\bin` and create a new environment variable: MAVEN_HOME with the value `C:\"Program Files"\Maven\apache-maven-X.X.X`. Change the X with the versión that you installed. Then open a console and use:
+If we don't have it in our computer or the version is older than we recommend, install it by going [here](https://maven.apache.org/download.cgi) and download the version that you want for Windows. Once you download it just unzip the file and add environment variables PATH with this: `C:\"Program Files"\Maven\apache-maven-X.X.X\bin` and create a new environment variable: MAVEN_HOME with the value `C:\"Program Files"\Maven\apache-maven-X.X.X`. Change the X with the versión that you installed. Then open a console and use:
 
 `mvn -version`
 
@@ -46,7 +46,7 @@ First of all we check if we have Java installed in our computer and what version
 
 ` java -version `
 
-If we don't have it in our computer or the version is older than we recommend, install it by going here and download the version that you want. When you complete the installation, check if you installed it correctly with: 
+If we don't have it in our computer or the version is older than we recommend, install it by going [here](https://www.oracle.com/java/technologies/java-se-glance.html) and download the version that you want. When you complete the installation, check if you installed it correctly with: 
 
 ` java -version `
 
@@ -54,7 +54,7 @@ Then we check if we have Maven installed with:
 
 `mvn -version`
 
-If we don't have it in our computer or the version is older than we recommend, install it by going here and download the version that you want for MAC OS. Once you download it you must change the permission with the command: `chown -R root:NombreDeUsuario ruta/apache-maven*` .Then we move to /opt and we open the file .profile with a notepad and add the following instruction: `PATH=$PATH:/opt/apache-maven/bin`. Save and close and then open a console and use:
+If we don't have it in our computer or the version is older than we recommend, install it by going [here](https://maven.apache.org/download.cgi) and download the version that you want for MAC OS. Once you download it you must change the permission with the command: `chown -R root:NombreDeUsuario ruta/apache-maven*` .Then we move to /opt and we open the file .profile with a notepad and add the following instruction: `PATH=$PATH:/opt/apache-maven/bin`. Save and close and then open a console and use:
 
 `mvn -version`
 
