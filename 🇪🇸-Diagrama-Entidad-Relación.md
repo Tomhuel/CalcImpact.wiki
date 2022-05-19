@@ -81,13 +81,6 @@
 | Pasiva1 | VARCHAR(2000) | Pasiva del conjunto de 2 piezas del conjunto de artefactos |
 | Pasiva2 | VARCHAR(2000) | Pasiva del conjunto de 4 piezas del conjunto de artefactos |
 
-### Tabla Enemigos
-| Campo | Tipo de campo | ¿Qué se almacena? |
-| ------------- | ------------- | ------------- |
-| Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código del enemigo |
-| Nombre | VARCHAR(40) | Nombre del enemigo |
-| Recursos | FOREIGN KEY Recursos | Recursos que suelta el enemigo |
-
 ___
 
 ## Relaciones
