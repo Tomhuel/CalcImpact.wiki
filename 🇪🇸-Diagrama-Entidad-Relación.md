@@ -21,19 +21,7 @@
 | Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código a cada personaje |
 | Nombre | VARCHAR(20) | Nombre del personaje |
 | Elemento | VARCHAR(7) | Elemento del personaje |
-| VidaBase | INT(6) | Vida base del personaje |
-| AtaqueBase | INT(4) | Ataque base del personaje |
-| DefensaBase | INT(5) | Defensa base del personaje |
-| Vida% | DECIMAL(4,2) | Vida adicional del propio personaje |
-| Ataque% | DECIMAL(4,2) | Ataque adicional del propio personaje |
-| Defensa% | DECIMAL(4,2) | Defensa adicional del propio personaje |
-| MaestriaElemental | INT(5) | Maestría Elemental del personaje |
-| RecargaEnergia | DECIMAL(4,2) | Recarga de energía del personaje |
-| BnElemental | DECIMAL(4,2) | Bono de daño elemental del personaje |
-| BnFisico | DECIMAL(4,2) | Bono de daño físico del personaje |
-| BnCuracion | DECIMAL(4,2) | Bono de curación del personaje |
-| ProbCrit | DECIMAL(4,2) | Probabilidad de crítico del personaje |
-| DnCrit | DECIMAL(5,2) | Daño crítico del personaje |
+| Estadisticas | FOREIGN KEY Estadisticas | Estadisticas del personaje |
 | Pasiva1 | FOREIGN KEY Pasiva_Pjs | Primera pasiva del personaje |
 | Pasiva2 | FOREIGN KEY Pasiva_Pjs | Segunda pasiva del personaje |
 | Pasiva3 | FOREIGN KEY Pasiva_Pjs | Tercera pasiva del personaje |
@@ -82,6 +70,23 @@
 | Pasiva1 | VARCHAR(2000) | Pasiva del conjunto de 2 piezas del conjunto de artefactos |
 | Pasiva2 | VARCHAR(2000) | Pasiva del conjunto de 4 piezas del conjunto de artefactos |
 
+### Tabla Estadisticas
+| Campo | Tipo de campo | ¿Qué se almacena? |
+| ------------- | ------------- | ------------- |
+| Codigo | SMALLINT AUTO_INCREMENT PRIMARY KEY | Se asigna el código a cada pasiva |
+| VidaBase | INT(6) | Vida base del personaje |
+| AtaqueBase | INT(4) | Ataque base del personaje |
+| DefensaBase | INT(5) | Defensa base del personaje |
+| Vida% | DECIMAL(4,2) | Vida adicional del propio personaje |
+| Ataque% | DECIMAL(4,2) | Ataque adicional del propio personaje |
+| Defensa% | DECIMAL(4,2) | Defensa adicional del propio personaje |
+| MaestriaElemental | INT(5) | Maestría Elemental del personaje |
+| RecargaEnergia | DECIMAL(4,2) | Recarga de energía del personaje |
+| BnElemental | DECIMAL(4,2) | Bono de daño elemental del personaje |
+| BnFisico | DECIMAL(4,2) | Bono de daño físico del personaje |
+| BnCuracion | DECIMAL(4,2) | Bono de curación del personaje |
+| ProbCrit | DECIMAL(4,2) | Probabilidad de crítico del personaje |
+| DnCrit | DECIMAL(5,2) | Daño crítico del personaje |
 ___
 
 ## Relaciones
